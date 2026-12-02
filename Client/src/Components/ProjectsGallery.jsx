@@ -53,6 +53,12 @@ const projects = [
     alt: "HAVEN",
     link: "/projects2/haven",
   },
+    {
+    slug: "creatorpulse",
+    src: "https://res.cloudinary.com/dydmptpcg/image/upload/v1796217908/Screenshot_2026-12-02_142334_znypom.png",
+    alt: "CREATORPULSE",
+    link: "/projects2/creatorpulse",
+  },
  
 ];
 
