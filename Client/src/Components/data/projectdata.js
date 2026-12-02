@@ -1,5 +1,27 @@
 const projects = [
   {
+    slug: "creatorpulse",
+    img: "https://res.cloudinary.com/dydmptpcg/image/upload/v1796217908/Screenshot_2026-12-02_142334_znypom.png",
+    title: "CreatorPulse",
+    desc: "An AI-powered intelligence platform that helps creators understand their performance, discover opportunities and decide what to create next.",
+    para1:
+      "CreatorPulse is an AI-powered intelligence platform that turns a creator's analytics into simple, actionable insights. It connects to a creator's YouTube channel with read-only access, and it passed Google's OAuth verification. Built with Next.js, TypeScript and Tailwind CSS, with Supabase for authentication and the database, Google's Gemini API for the AI insights, Recharts for charts, and Vercel for hosting. TikTok integration is in development.",
+    para2:
+      "Creators have plenty of analytics but little guidance. Dashboards show numbers without saying what they mean, which videos worked and why, who the audience is, or what to make next. Data is also shown as a single snapshot, so creators can't see how their channel is changing over time. The result is guesswork, and creators spend their time reading charts instead of creating.",
+    para3:
+      "CreatorPulse turns channel data into plain-language answers. It shows channel stats, top videos and daily views, and audience insights such as top countries, age, gender and watch time. AI insights are generated from the creator's own data, and a daily scheduled job saves snapshots so the dashboard shows real change over time instead of treating the latest number as history. A Weekly Creator Intelligence Brief summarises what changed and what to do next. Data is protected with per-user access rules, and tokens are kept server-side. The platform is now running a pilot with early creators.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Supabase",
+      "Gemini API",
+      "Recharts",
+      "Vercel",
+    ],
+    link: "https://creatorpulse.cv",
+  },
+  {
     slug: "medicx",
     img: "https://res.cloudinary.com/dydmptpcg/image/upload/v1763632234/Screenshot_2025-11-20_104944_uxotyh.png",
     title: "MedicX",
@@ -66,7 +88,7 @@ const projects = [
   // },
   {
     slug: "page.ai-web",
-    desc:"An AI offline tutor.",
+    desc: "An AI offline tutor.",
     img: "https://res.cloudinary.com/dydmptpcg/image/upload/v1785102092/Screenshot_2026-07-26_223954_jqiyrk.png",
     title: "Page.AI",
     para1:
