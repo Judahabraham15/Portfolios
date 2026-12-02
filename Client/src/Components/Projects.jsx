@@ -24,6 +24,7 @@ import {
   SiShadcnui,
   SiTailwindcss,
   SiTypescript,
+  SiSupabase,
 } from "react-icons/si";
 import { IconBrandTypescript, IconZodiacGemini } from "@tabler/icons-react";
 import { paths } from "../utils/paths";
@@ -44,6 +45,19 @@ const Projects = () => {
         <FaNodeJs color="#1a1a1a" />,
       ],
       link: "/projects2/myright",
+    },
+    {
+      slug: "creatorpulse",
+      img: "https://res.cloudinary.com/dydmptpcg/image/upload/v1796217908/Screenshot_2026-12-02_142334_znypom.png",
+      title: "CreatorPulse",
+      desc: "An AI-powered intelligence platform that helps creators understand their performance, discover opportunities and decide what to create next.",
+      icons: [
+        <SiTailwindcss color="#1a1a1a" />,
+        <SiNextdotjs color="#1a1a1a" />,
+        <IconBrandTypescript size={25} color="#1a1a1a" />,
+        <SiSupabase color="#1a1a1a" />,
+      ],
+      link: "/projects2/creatorpulse",
     },
     {
       slug: "haven",
@@ -72,19 +86,7 @@ const Projects = () => {
       ],
       link: "/projects2/shift-web",
     },
-    // {
-    //   slug: "medicx",
-    //   img: "https://res.cloudinary.com/dydmptpcg/image/upload/v1763632234/Screenshot_2025-11-20_104944_uxotyh.png",
-    //   title: "MedicX",
-    //   desc: "A healthcare startup dedicated to improving medical accessibility and  quality of life.",
-    //   icons: [
-    //     <SiTailwindcss color="#1a1a1a" key="css3" />,
-    //     <FaReact color="#1a1a1a" key="react" />,
-    //     <FaJs color="#1a1a1a" key="js" />,
-    //     <SiHubspot />,
-    //   ],
-    //   link: "/projects2/medicx",
-    // },
+
     {
       slug: "jshare",
       img: "https://res.cloudinary.com/dydmptpcg/image/upload/v1763633342/Screenshot_2025-11-20_105948_vnxvlg.png",
