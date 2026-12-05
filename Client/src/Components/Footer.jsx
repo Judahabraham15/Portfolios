@@ -30,7 +30,7 @@ const icons = [
     icon: <IconBrandLinkedin size={18} />,
     link: "https://www.linkedin.com/in/judah-abraham-aaba1b339/",
   },
-  { icon: <IconMail size={18} />, link: "mailto:your@email.com" },
+  { icon: <IconMail size={18} />, link: "mailto:judahabraham4good@gmail.com" },
 ];
 
 const Footer = ({ setIsModalOpen }) => {
