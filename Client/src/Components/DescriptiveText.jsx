@@ -17,7 +17,7 @@ const DescriptiveText = () => {
   }, [isInView, controls]);
 
   const mainText =
-    "With 1+ years of hands-on experience, I've helped startups and teams build modern, accessible web experiences with cutting-edge frontend technologies.";
+    "With 2+ years of hands-on experience, I've helped startups and teams build modern, accessible web experiences with cutting-edge frontend technologies.";
   const words = mainText.split(" ");
 
   const wordVariant = {
@@ -62,7 +62,7 @@ const DescriptiveText = () => {
               animate={controls}
               custom={index}
               className={`inline-block mr-[0.3em] ${
-                word.includes("1+") || word.includes("years")
+                word.includes("2+") || word.includes("years")
                   ? "text-brand-text"
                   : ""
               }`}

@@ -34,7 +34,7 @@ const About = () => {
           className="text-gray-700 text-sm sm:text-base leading-relaxed mt-6"
         >
           I'm Judah Abraham, a 18-year-old Nigerian self-taught software
-          developer, with 1+ year experience in web development. I specialize in
+          developer, with 2+ year experience in web development. I specialize in
           building modern, functional user interfaces and robust applications
           that solve real-world problems. I'm also looking to expand into App
           development and AI & Machine learning soon.
