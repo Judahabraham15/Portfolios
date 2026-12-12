@@ -61,7 +61,7 @@ const projects = [
       "Schdan UI",
       "Tailwind",
     ],
-    link: "https://my-right-one.vercel.app/",
+    link: "https://my-right-steel.vercel.app",
     githubLink: "https://github.com/tech-monarch/MyRight",
   },
   {
