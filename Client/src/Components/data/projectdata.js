@@ -64,7 +64,7 @@ const projects = [
     link: "https://my-right-steel.vercel.app",
     githubLink: "https://github.com/tech-monarch/MyRight",
   },
-  {
+  {     
     slug: "shift-web",
     img: "https://res.cloudinary.com/dydmptpcg/image/upload/v1785102092/Screenshot_2026-07-26_223846_korses.png",
     title: "Shift Web",
@@ -79,13 +79,7 @@ const projects = [
     link: "https://shift-web-ochre.vercel.app",
     githubLink: "https://github.com/Pantheon-launchpad/Shift-Web",
   },
-  // {
-  //   slug: "shift-mobile",
-  // img: "https://res.cloudinary.com/dydmptpcg/image/upload/v1786022639/shift_login_aujfme.jpg",
-  //   title: "Shift Mobile",
-  //   desc: "Shift Mobile App, a platform that turns your goal into today's one task — and proof you did it.",
-
-  // },
+  
   {
     slug: "page.ai-web",
     desc: "An AI offline tutor.",
